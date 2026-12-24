@@ -1126,3 +1126,67 @@ nav svg {
     padding-inline: 2px;
   }
 }
+#controls[hidden] {
+  display: none;
+}
+.schematic {
+  width: 100%;
+  display: block;
+  margin: auto;
+}
+.schematic path {
+  vector-effect: non-scaling-stroke;
+  stroke-width: 1;
+}
+.schematic .shell {
+  fill: #03180c;
+}
+.schematic .detail {
+  stroke: #267348;
+}
+.schematic .lit {
+  filter: drop-shadow(0 0 4px #46ff7b88);
+}
+.schematic .lit .shell {
+  fill: #76ff9d;
+  stroke: #c9ffd9;
+  stroke-width: 1.6;
+}
+.schematic .lit .detail {
+  stroke: #0c6033;
+}
+.schematic .callouts {
+  stroke: var(--bright);
+}
+.schematic text {
+  font-size: 16px;
+  font-weight: bold;
+  fill: var(--bright);
+  stroke: none;
+  letter-spacing: 0.04em;
+}
+#instruments:has(.schematic) {
+  padding: 8px 0;
+}
+#instruments:has(.schematic) figure {
+  display: none;
+}
+#instruments .schematic {
+  grid-row: 1;
+  grid-column: 1/3;
+  max-height: 24vh;
+  padding-right: 2%;
+}
+#answer .schematic {
+  margin: 0 auto 12px;
+  max-width: 560px;
+}
+#readout .schematic {
+  max-height: 80cqh;
+  margin: 5cqh auto;
+}
+@media (max-width: 600px) {
+  .schematic text {
+    font-size: 18px;
+  }
+}
