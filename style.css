@@ -1087,7 +1087,7 @@ main.paired {
 #answer .stars svg {
   max-height: 40cqh;
 }
-:is(#sky, .stars) svg :is(path, circle, ellipse):not([stroke-width]) {
+:is(#sky, .stars) svg path:not([stroke-width]) {
   vector-effect: non-scaling-stroke;
   stroke-width: 0.9;
 }
@@ -1112,7 +1112,7 @@ nav svg {
   stroke: currentColor;
   fill: none;
   stroke-width: 1.65;
-  stroke-linejoin: round;
+  stroke-linejoin: miter;
 }
 @media (max-width: 760px) {
   nav button {
