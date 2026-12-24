@@ -943,7 +943,7 @@ tbody th {
   font-size: 0.95em;
   color: var(--bright);
 }
-#readout .plot input[type='range'] {
+:is(#answer, #readout) .plot input[type='range'] {
   grid-column: 2;
   grid-row: 1;
   opacity: 0;
@@ -1001,5 +1001,69 @@ td.stock {
   }
   .area:has(canvas) .fallback {
     display: flex;
+  }
+}
+
+main.paired {
+  position: relative;
+}
+.paired article {
+  margin: 12px 0;
+}
+#answer {
+  font-size: clamp(12px, 1.15vw, 15px);
+  margin-top: 15px;
+  padding-bottom: 15px;
+}
+#answer .readline {
+  margin: 0 0 10px;
+}
+#answer .metric {
+  grid-template-columns: 7ch 18ch 1fr;
+}
+#answer .stars {
+  font-size: inherit;
+  margin: 10px 0;
+}
+#answer .plot {
+  margin-bottom: 10px;
+}
+@media (min-width: 851px) {
+  main.paired {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    gap: 3%;
+    overflow: hidden;
+  }
+  .paired #chat,
+  #answer {
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--dim) black;
+  }
+  .paired #chat {
+    padding-right: 1ch;
+  }
+  #answer {
+    border-left: 1px solid var(--line);
+    padding-left: 5%;
+    align-self: start;
+    max-height: calc(100% - 15px);
+  }
+}
+@media (max-width: 850px) {
+  body.answering {
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+  }
+  .answering #instruments {
+    display: none;
+  }
+  #answer {
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+  }
+  #answer .plot {
+    grid-template-rows: clamp(100px, 18vh, 160px) auto;
   }
 }
