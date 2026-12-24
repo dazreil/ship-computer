@@ -7,8 +7,8 @@
     <meta name="robots" content="noindex" />
     <title>Ship Computer</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="./style.css?v=6" />
-    <script type="module" src="./app.js?v=6"></script>
+    <link rel="stylesheet" href="./style.css?v=7" />
+    <script type="module" src="./app.js?v=7"></script>
   </head>
   <body>
     <header>
@@ -31,10 +31,26 @@
       </div>
     </section>
     <nav aria-label="Display">
-      <button data-view="terminal" aria-pressed="true">Terminal</button>
-      <button data-view="charts">Charts</button>
-      <button data-view="sheet">Spreadsheet</button>
-      <button data-view="flight">Flight</button>
+      <button data-view="terminal" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 4H22V20H2Z M6 8L10 12L6 16 M13 16H18" /></svg
+        >Terminal
+      </button>
+      <button data-view="charts">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 3V21H22 M5 15L10 9L14 13L22 4 M17 4H22V9" /></svg
+        >Charts
+      </button>
+      <button data-view="sheet">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 3H22V21H2Z M2 9H22 M2 15H22 M9 3V21" /></svg
+        >Spreadsheet
+      </button>
+      <button data-view="flight">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 12L22 3L16 22L11 14Z M11 14L22 3 M6 17L2 21 M9 19L7 21" /></svg
+        >Flight
+      </button>
     </nav>
     <main>
       <section id="display" hidden>

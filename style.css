@@ -1091,3 +1091,38 @@ main.paired {
   vector-effect: non-scaling-stroke;
   stroke-width: 0.9;
 }
+figure svg {
+  display: block;
+  margin: auto;
+  width: min(100%, 17.28em);
+  filter: drop-shadow(0 0 2px #46ff7b44);
+}
+nav button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+}
+nav button::before,
+nav button::after {
+  content: none;
+}
+nav svg {
+  width: 1.3em;
+  height: 1.3em;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.65;
+  stroke-linejoin: round;
+}
+@media (max-width: 760px) {
+  nav button {
+    gap: 0.35em;
+    padding-inline: 3px;
+  }
+}
+@media (max-width: 380px) {
+  nav button {
+    flex-direction: column;
+    padding-inline: 2px;
+  }
+}
