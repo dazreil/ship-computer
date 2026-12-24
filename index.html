@@ -1,36 +1,67 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a1014">
-<meta name="robots" content="noindex">
-<title>Ship Computer</title>
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="./style.css">
-<script type="module" src="./app.js"></script>
-</head>
-<body>
-<header>
-<h1><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1 39 36 20 27 1 36Z" fill="currentColor"/><path d="M20 10 26 26 20 22 14 26Z" fill="#0a1014"/><circle cx="20" cy="34" r="2" fill="currentColor"/></svg>Ship Computer</h1>
-<div id="status" role="status">Recording</div>
-<button id="examine" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V3m0 1c5-5 9 5 15 0v10c-6 5-10-5-15 0" /></svg>Examine log</button>
-</header>
-<main>
-<section id="intro">
-<canvas width="1200" height="540" aria-hidden="true"></canvas>
-<h2>Welcome, Watch Officer.</h2>
-</section>
-<section id="chat" role="log" aria-label="Ship communications"></section>
-</main>
-<footer>
-<form id="command">
-<span aria-hidden="true">❯</span>
-<textarea rows="1" maxlength="2048" id="message" aria-label="Message the ship computer" placeholder="Message the ship computer" autofocus></textarea>
-<button id="send" aria-label="Send" type="submit"><svg viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button>
-</form>
-<div class="bottom"><label><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><input id="callsign" maxlength="28" aria-label="Call sign" placeholder="Call sign" autocomplete="off"></label>
-<button id="retry" hidden>Retry save</button><span id="notice" role="status"></span></div>
-</footer>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a1014" />
+    <meta name="robots" content="noindex" />
+    <title>Ship Computer</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 1 39 36 20 27 1 36Z" fill="currentColor" />
+          <path d="M20 10 26 26 20 22 14 26Z" fill="#0a1014" />
+          <circle cx="20" cy="34" r="2" fill="currentColor" /></svg
+        >Ship Computer
+      </h1>
+      <div id="status" role="status">Recording</div>
+      <button id="examine" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 21V3m0 1c5-5 9 5 15 0v10c-6 5-10-5-15 0" /></svg
+        >Examine log
+      </button>
+    </header>
+    <main>
+      <section id="intro">
+        <canvas width="1200" height="540" aria-hidden="true"></canvas>
+        <h2>Welcome, Watch Officer.</h2>
+      </section>
+      <section id="chat" role="log" aria-label="Ship communications"></section>
+    </main>
+    <footer>
+      <form id="command">
+        <span aria-hidden="true">❯</span>
+        <textarea
+          rows="1"
+          maxlength="2048"
+          id="message"
+          aria-label="Message the ship computer"
+          placeholder="Message the ship computer"
+          autofocus
+        ></textarea>
+        <button id="send" aria-label="Send" type="submit">
+          <svg viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7" /></svg>
+        </button>
+      </form>
+      <div class="bottom">
+        <label
+          ><svg viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21a8 8 0 0 1 16 0" /></svg
+          ><input
+            id="callsign"
+            maxlength="28"
+            aria-label="Call sign"
+            placeholder="Call sign"
+            autocomplete="off"
+        /></label>
+        <button id="retry" hidden>Retry save</button><span id="notice" role="status"></span>
+      </div>
+    </footer>
+  </body>
 </html>
