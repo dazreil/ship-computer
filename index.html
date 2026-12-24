@@ -7,8 +7,8 @@
     <meta name="robots" content="noindex" />
     <title>Ship Computer</title>
     <link rel="icon" href="data:," />
-    <link rel="stylesheet" href="./style.css?v=2" />
-    <script type="module" src="./app.js?v=2"></script>
+    <link rel="stylesheet" href="./style.css?v=3" />
+    <script type="module" src="./app.js?v=3"></script>
   </head>
   <body>
     <header>
@@ -30,7 +30,24 @@
         <div id="bars"></div>
       </div>
     </section>
+    <nav aria-label="Display">
+      <button data-view="terminal" aria-pressed="true">Terminal</button>
+      <button data-view="charts">Charts</button>
+      <button data-view="sheet">Spreadsheet</button>
+      <button data-view="flight">Flight</button>
+    </nav>
     <main>
+      <section id="display" hidden>
+        <div id="controls">
+          <strong>Forecast</strong>
+          <button id="mode" title="Switch between cruise and boost">Cruise</button>
+          <label>Crew <input id="people" type="number" min="1" max="100" /></label>
+          <label>Food cut <input id="foodCut" type="number" min="0" max="50" />%</label>
+          <label>Water cut <input id="waterCut" type="number" min="0" max="50" />%</label>
+          <button id="reset">Reset</button>
+        </div>
+        <div id="readout"></div>
+      </section>
       <section id="intro">
         <pre id="sky" aria-hidden="true"></pre>
         <h2>Welcome, Watch Officer.</h2>
